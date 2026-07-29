@@ -29,3 +29,9 @@ Yes — open a project and choose **Animation settings** to adjust the frame dur
 
 **The play button shows single frames instead of my GIF.**
 The encoded GIF plays only while it matches your frames. After editing a project, tap *Make GIF* again to re-encode it.
+
+## Support the project
+
+GifMotion is free, with no ads and no tracking. If it saved you some time, a donation goes towards keeping it maintained:
+
+[![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)
