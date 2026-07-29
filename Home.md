@@ -1,12 +1,10 @@
-# Privacy Policy for GifMotion.
+# GifMotion
 
-This privacy statement describes how David Galindo collects and uses the personal information you provide. It also describes the choices available to you regarding our use of your personal information and how you can access and update this information.
+GifMotion turns a still photo into an animated GIF by panning, zooming and slicing across it. Pick a photo, choose a motion, fine-tune the frames and share the result — everything happens on your device.
 
-## Location Services
-We request access and collect your location information, just to provide you better ads.
+Available for iOS and Windows.
 
-## Collection and Use
-We don\'t collect any kind of following personal information from you
+## Pages
 
-## Sharing Your Information
-We will NOT share your information with any third parties in any way
+- [Support](Support) — quick start, FAQ and how to reach us
+- [Privacy Policy](Privacy-Policy) — what we collect (nothing)
