@@ -24,6 +24,11 @@ Everything stays on your device, inside the app's own storage. Nothing is upload
 **Why is my exported GIF so large?**
 GIF size grows with frame count, frame size and JPEG quality. Try a smaller frame size or lower quality in **Settings**.
 
+**Can I send a GIF to another app?**
+Yes. In the animation preview, the share button offers *Share* — the usual share sheet — and *Open in another app*, which goes straight to the apps that can open a GIF. Shared GIFs carry the project's name, so the receiving app shows "Molly" rather than an internal file name.
+
+One of those apps is [Polyptych](https://github.com/nowheremanmail/Polyptych/wiki), which takes a GIF and spreads it across several iPhones and iPads laid side by side, playing the frames across all of them at once. Send a GIF to it and it becomes a new show named after your project.
+
 **Can I change the speed of an animation?**
 Yes — open a project and choose **Animation settings** to adjust the frame duration and how many times it repeats.
 
